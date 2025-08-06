@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Movie Search</h1>
+        <div class="search-container">
+            <input type="text" id="query" placeholder="Enter movie title">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+    
+    <main>
+        <div id="movies" class="movies-container"></div>
+    </main>
+
+    <!-- Modal for movie details -->
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="movieDetails"></div>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
